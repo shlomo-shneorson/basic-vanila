@@ -508,9 +508,9 @@
 #sidebar {
   background-color: #0f172a;
   border: 1px solid #1e293b;
-  border-radius: 14px;
+
   padding: 12px;
-  max-height: calc(100vh - 110px);
+
   overflow-y: auto;
   overflow-x: hidden;
   position: sticky;
